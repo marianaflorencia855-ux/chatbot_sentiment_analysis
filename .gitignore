@@ -1,0 +1,9 @@
+
+# Aider Studio (auto-added)
+REPO_MAP.md
+.aider/
+
+.env
+__pycache__/
+.pytest_cache/
+.vscode/

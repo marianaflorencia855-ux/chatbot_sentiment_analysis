@@ -1,0 +1,7 @@
+langchain>=1.0
+langchain-core
+pydantic>=2
+langchain-openai
+langchain-google-genai
+streamlit>=1.40
+python-dotenv
