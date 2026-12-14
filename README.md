@@ -1,3 +1,6 @@
+<img width="1322" height="766" alt="Captura de pantalla 2026-12-14 a las 12 29 05 p  m" src="https://github.com/user-attachments/assets/83201bef-188c-4658-93d0-4bfbdd6b7948" />
+
+
 # Studio Chat
 
 Chatbot con LangChain y Streamlit, compatible con OpenAI y Gemini. Tiene dos modos: conversación y análisis de sentimientos.
